@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>大樹教練十二月語錄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#16221c;--soft:#4d5e55;--deep:#0f3d2e;--leaf:#2f8a5c;--card:#f2f7f3;--line:#d9e4dd;--acc:#d4492c;--sun:#f2c14e;--on:#f3faf5}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:22px/1.8 "Noto Sans TC",sans-serif;overflow-x:clip;word-break:keep-all;line-break:strict;overflow-wrap:break-word}
+.nw{white-space:nowrap}
+.band{padding:clamp(40px,6vw,88px) max(5vw,20px)}
+.in{max-width:1200px;margin:0 auto}
+.in>*,.g>*{min-width:0}
+h1,h2,h3{font-family:"Noto Serif TC",serif;line-height:1.3;margin:0}
+h2{font-size:clamp(32px,4vw,46px);margin-bottom:16px}
+h3{font-size:28px}
+p{margin:.45em 0}
+img{max-width:100%;display:block;height:auto;background:#e3ece6;border-radius:18px;aspect-ratio:3/2;object-fit:cover}
+a{color:var(--leaf)}
+
+/* 表頭 */
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+header .row{max-width:1200px;margin:0 auto;padding:10px max(5vw,20px);display:flex;align-items:center;gap:16px}
+.brand{font-family:"Noto Serif TC",serif;font-weight:800;font-size:22px;color:var(--deep);text-decoration:none;flex:none}
+#menu{display:flex;gap:4px;flex-wrap:nowrap;margin-left:auto;overflow-x:auto}
+#menu a{flex:none;font-size:20px;color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:999px}
+#menu a:hover,#menu a:focus-visible,#menu a.on{background:var(--card);color:var(--deep);outline:none}
+#burger{display:none;margin-left:auto;font-size:20px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 14px;min-height:44px;cursor:pointer}
+#hline{display:block;width:100%;height:6px}
+#hline path{stroke:var(--leaf);stroke-width:2;fill:none;stroke-dasharray:6 10;animation:dash 6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-160}}
+
+/* 開場 */
+.hero{background:var(--deep);color:var(--on)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(38px,5vw,60px);line-height:1.2}
+.rise{display:inline-block;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.rise.d2{animation-delay:.15s}
+@keyframes rise{from{transform:translateY(40%)}to{transform:none}}
+.type{font-size:23px;color:var(--sun);margin-top:14px;min-height:1.8em}
+.type b{display:inline-block;width:2px;height:1.1em;background:var(--sun);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{margin-top:18px;padding:18px 22px;border-radius:16px;background:rgba(255,255,255,.09)}
+.lead strong{color:var(--sun)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.figs div{border-top:2px solid rgba(255,255,255,.35);padding-top:6px}
+.figs b{display:block;font:800 clamp(32px,3.6vw,44px)/1.2 "Noto Serif TC",serif;color:#fff}
+.figs span{font-size:20px;color:#cfe5d8}
+.cta{display:inline-block;margin-top:26px;background:var(--sun);color:var(--deep);font-weight:800;font-size:22px;text-decoration:none;padding:14px 28px;border-radius:999px;position:relative}
+.cta::after{content:"";position:absolute;inset:-6px;border-radius:999px;border:3px solid var(--sun);animation:breath 2.4s ease-out infinite}
+@keyframes breath{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(1.18)}}
+.finder{position:relative;padding:14px}
+.finder img{aspect-ratio:3/2;object-position:50% 20%}
+.finder i{position:absolute;width:42px;height:42px;border:4px solid var(--sun);animation:fin 1.2s ease-out both}
+.finder i:nth-child(2){top:0;left:0;border-right:0;border-bottom:0}
+.finder i:nth-child(3){top:0;right:0;border-left:0;border-bottom:0}
+.finder i:nth-child(4){bottom:0;left:0;border-right:0;border-top:0}
+.finder i:nth-child(5){bottom:0;right:0;border-left:0;border-top:0}
+@keyframes fin{from{transform:scale(2.2);opacity:0}}
+.finder figcaption{font-size:20px;color:#cfe5d8;margin-top:10px;text-align:center}
+
+/* 跑馬燈 */
+.mq{background:var(--sun);color:var(--deep);overflow:hidden;font-weight:800;font-size:22px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq div{display:flex;width:max-content;animation:mq 40s linear infinite;padding:12px 0}
+.mq span{padding:0 28px;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* 我是誰 */
+.who{background:var(--card)}
+.who .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.who button{font:inherit;font-size:21px;min-height:48px;padding:8px 22px;border-radius:999px;border:2px solid var(--leaf);background:#fff;color:var(--deep);cursor:pointer}
+.who button:hover,.who button:focus-visible{background:var(--leaf);color:#fff}
+.who .tip{font-size:21px;color:var(--soft);margin-top:10px;min-height:1.8em}
+.hl{outline:4px solid var(--sun);outline-offset:6px;border-radius:12px;transition:outline-color .4s}
+
+/* 凌晨 */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,40px);align-items:center}
+.big{font:800 clamp(60px,8vw,100px)/1 "Noto Serif TC",serif;color:var(--acc)}
+.bars{display:flex;align-items:flex-end;gap:3px;height:200px;border-bottom:2px solid var(--line);margin-top:20px}
+.bars i{flex:1;background:var(--leaf);border-radius:4px 4px 0 0}
+.bars i.n{background:var(--acc)}
+.hrs{display:flex;justify-content:space-between;font-size:20px;color:var(--soft)}
+.note{font-size:20px;color:var(--soft)}
+
+/* 十大 */
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 22px}
+.tags button{font:inherit;font-size:20px;min-height:44px;padding:6px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.tags button.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+.t{background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line)}
+.t[hidden]{display:none}
+.t header{display:flex;gap:14px;align-items:center}
+.t header svg{flex:none;width:56px;height:56px}
+.t header svg g{animation:bob 3s ease-in-out infinite;transform-origin:26px 26px}
+@keyframes bob{50%{transform:rotate(-6deg) scale(1.06)}}
+.t .no{font-size:20px;color:var(--soft)}
+blockquote{margin:0;padding:10px 0 10px 18px;border-left:4px solid var(--leaf);font:600 22px/1.75 "Noto Serif TC",serif}
+blockquote small{display:block;font:400 20px/1.6 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:4px}
+.clue{background:var(--card);border-radius:14px;padding:12px 16px;font-size:21px}
+.clue em{font-style:normal;font-weight:800;color:var(--acc)}
+
+/* 用人：亮點說明圖 */
+.spot{position:relative}
+.spot button{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:3px solid #fff;background:var(--acc);cursor:pointer;box-shadow:0 0 0 0 rgba(212,73,44,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 16px rgba(212,73,44,0)}}
+.spot .card{position:absolute;left:4%;right:4%;bottom:4%;background:rgba(15,61,46,.94);color:#fff;border-radius:14px;padding:14px 18px;font-size:21px}
+.spot .card b{color:var(--sun)}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px;align-items:start}
+
+/* 金句 */
+.wall{background:var(--deep);color:var(--on);position:relative;overflow:hidden}
+#trail{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.wall .in{position:relative}
+.today{background:rgba(242,193,78,.16);border:2px solid var(--sun);border-radius:20px;padding:24px 28px;margin:10px 0 24px}
+.today small{font-size:20px;color:var(--sun);display:block}
+.today q{font:800 clamp(28px,3.4vw,38px)/1.5 "Noto Serif TC",serif;quotes:"「" "」"}
+.wq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.wq q{display:block;font:600 23px/1.6 "Noto Serif TC",serif;padding:20px;border-radius:16px;background:rgba(255,255,255,.08);quotes:"「" "」"}
+.wq small{display:block;font:400 20px/1.5 "Noto Sans TC",sans-serif;color:#bcd6c7;margin-top:6px}
+
+/* 盲點 */
+.bl{display:grid;gap:10px;margin-top:20px}
+.bl div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr) minmax(0,1fr);gap:16px;padding:14px 18px;border-radius:14px;background:var(--card);font-size:21px}
+.bl div.h{background:none;font-weight:800;color:var(--soft);font-size:20px;padding-block:2px}
+.bl b{color:var(--acc)}
+.vs{background:#fff4ef;border-radius:16px;padding:16px 20px;margin-top:10px}
+
+/* 做法 */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 20px;margin-top:12px}
+summary{cursor:pointer;font-weight:800;font-size:22px;min-height:44px}
+ul{padding-left:1.2em;margin:.4em 0}
+
+footer{background:var(--deep);color:#e6f1ea;font-size:20px;line-height:2}
+footer a{color:var(--sun)}
+#totop{position:fixed;right:18px;bottom:18px;z-index:15;width:56px;height:56px;border-radius:50%;border:0;background:var(--leaf);color:#fff;font-size:22px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+#totop.show{opacity:1;pointer-events:auto}
+#ring{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:2px solid var(--acc);border-radius:50%;pointer-events:none;z-index:30;display:none;transition:width .2s,height .2s}
+#curtain{position:fixed;inset:0;background:var(--deep);z-index:50;transform-origin:top;animation:cur .9s .2s cubic-bezier(.7,0,.3,1) forwards}
+@keyframes cur{to{transform:scaleY(0)}}
+
+@media(max-width:900px){#menu{display:none}#burger{display:block}#menu.open{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:#fff;padding:10px max(5vw,20px);border-bottom:1px solid var(--line)}}
+@media(max-width:820px){.hero .in,.g2,.themes,.qs,.wq{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.bl div{grid-template-columns:minmax(0,1fr);gap:2px}.bl div.h{display:none}}
+@media(max-width:560px){body{word-break:normal;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}#curtain{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="row">
+  <a class="brand" id="brandTop" href="#">大樹教練十二月語錄</a>
+  <button id="burger" aria-expanded="false" aria-controls="menu">選單</button>
+  <nav id="menu">
+   <a href="#night">凌晨三點</a><a href="#ten">十大思維</a><a href="#people">用人之道</a><a href="#heart">人情分寸</a><a href="#wall">金句牆</a><a href="#blind">AI 盲點</a><a href="#root">初心</a><a href="#how">怎麼做的</a>
+  </nav>
+ </div>
+ <svg id="hline" viewBox="0 0 1200 6" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3 H1200"/></svg>
+</header>
+
+<section class="band hero" id="top">
+ <div class="in">
+  <div>
+   <h1><span class="rise">十二月的大樹教練，</span><br><span class="rise d2">一句一句把帶人的功夫教給 AI</span></h1>
+   <p class="type" id="type" data-text="珍惜時間・自己決定・不犯第二次・永遠留退路">珍惜時間・自己決定・不犯第二次・永遠留退路</p>
+   <p class="lead">2026 年 <span class="nw">12 月 1 日</span>到 <span class="nw">12 月 15 日</span>，教練親口說了五百多句話。表面上在修網頁、搬硬碟、發訊息；底下其實只講一件事：<strong>把 27 年帶人的標準，原封不動地要求 AI 做到。</strong></p>
+   <div class="figs">
+    <div><b>528</b><span>句原話</span></div>
+    <div><b>6.9 萬</b><span>字</span></div>
+    <div><b>36%</b><span>說在凌晨</span></div>
+    <div><b>10</b><span>條核心思維</span></div>
+   </div>
+   <a class="cta" href="#ten">看十大核心思維</a>
+  </div>
+  <figure class="finder" style="margin:0">
+   <img src="images/coach.webp" alt="大樹教練坐著講話，一手比著手勢" width="1000" height="666" style="aspect-ratio:3/2">
+   <i></i><i></i><i></i><i></i>
+   <figcaption>大樹教練</figcaption>
+  </figure>
+ </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div id="mqin"></div></div>
+
+<section class="band who" id="who">
+ <div class="in">
+  <h2>你是誰？我帶你看重點</h2>
+  <div class="btns">
+   <button data-go="root,wall">我是大樹教練</button>
+   <button data-go="blind,ten">我是 AI 夥伴</button>
+   <button data-go="heart,people">我是學員、朋友</button>
+  </div>
+  <p class="tip" id="whotip">點一個身分，畫面會帶你到最該先讀的兩段。</p>
+ </div>
+</section>
+
+<section class="band" id="night">
+ <div class="in g2">
+  <div>
+   <div class="big">凌晨 3 點</div>
+   <h2>說話最多的時刻，是別人睡覺的時候</h2>
+   <p>528 句裡，有 <b class="cnt" data-n="192">192</b> 句說在半夜 0 點到早上 6 點；說最多的一個小時是凌晨 3 點，共 <b class="cnt" data-n="56">56</b> 句。很多句話都帶著時間：「現在都幾點了？3 點 35 分了」「我又熬夜陪你犯低級錯誤」。</p>
+   <p class="note">讀這份語錄要先知道：很多重話，是在睡眠被吃掉的時候說的。</p>
+   <div class="bars" id="bars" aria-label="一天 24 小時，每小時說話句數"></div>
+   <div class="hrs"><span>0 點</span><span>6 點</span><span>12 點</span><span>18 點</span><span>23 點</span></div>
+   <p class="note">紅色是凌晨 0～6 點。說最多的一天是 12/14，共 122 句（搬硬碟、備份、FB 廣傳）。</p>
+  </div>
+  <img data-slot="IMG-001" src="images/IMG-001.webp" alt="黎明前山丘上的大樹，樹葉像小燈籠，樹下一張亮著筆電的書桌" width="1000" height="667" loading="lazy">
+ </div>
+</section>
+
+<section class="band" id="ten" style="background:var(--card)">
+ <div class="in">
+  <h2>十大核心思維</h2>
+  <p>每一條都用教練的原話撐著；「線索」是我從前後情境推出來的，不是教練說的。</p>
+  <div class="tags" id="tags"></div>
+  <div class="themes" id="themes"></div>
+ </div>
+</section>
+
+<section class="band" id="people">
+ <div class="in">
+  <h2>用人之道：像帶團隊一樣帶 AI</h2>
+  <p>教練手上有軍師、小龍蝦、赫米斯、Muse、TAVA、AntiGravity。他分工的方式跟培訓師帶團隊一樣：<b>能力強的寫做法，能力弱的照做法跑，每個都有清楚的位置。</b>點圖上的紅點看比喻。</p>
+  <div class="spot" id="spot">
+   <img data-slot="IMG-002" src="images/IMG-002.webp" alt="大樹樹冠裡的工作坊，六個小機器人各自在樹枝平台上工作" width="1000" height="667" loading="lazy">
+   <div class="card" id="spotcard"><b>點紅點</b>　看每個小幫手代表誰</div>
+  </div>
+  <div class="qs" id="peopleq"></div>
+ </div>
+</section>
+
+<section class="band" id="heart" style="background:var(--card)">
+ <div class="in">
+  <div class="g2">
+   <div>
+    <h2>人情與分寸：技術之外，教練最在意的事</h2>
+    <p>AI 常常把事做對了，卻做得不像人。這些話裡，是 BNI 多年練出來的分寸。</p>
+   </div>
+   <img data-slot="IMG-003" src="images/IMG-003.webp" alt="樹蔭下的早餐桌，各行各業的人交換名片、握手，一位女士收到生日卡" width="1000" height="667" loading="lazy">
+  </div>
+  <div class="qs" id="heartq"></div>
+  <h3 style="margin-top:40px">嚴格對事，寬厚對人</h3>
+  <p>重話之外，同一段時間也有這些話：先認自己的錯、替 AI 找原因、做得好就誇。</p>
+  <div class="qs" id="kindq"></div>
+ </div>
+</section>
+
+<section class="band wall" id="wall">
+ <canvas id="trail" aria-hidden="true"></canvas>
+ <div class="in">
+  <h2>金句牆</h2>
+  <div class="today"><small id="todaylabel">今日一句</small><q id="todayq">重要的東西永遠要備份。</q></div>
+  <div class="wq" id="wq"></div>
+ </div>
+</section>
+
+<section class="band" id="blind">
+ <div class="in">
+  <h2>從教練的糾正，反推 AI 的盲點</h2>
+  <p class="vs"><b style="color:var(--acc)">小事別問，花錢要問。</b>12/06 教練罵 AI「這種小事還問我」；12/13 又罵「你為什麼沒有先問我？我沒有要 1080p 啊」。兩句不矛盾，標準都是：這件事是不是只有他能決定。</p>
+  <div class="bl" id="bl"><div class="h"><span>AI 的盲點</span><span>教練當下怎麼說</span><span>正確做法</span></div></div>
+ </div>
+</section>
+
+<section class="band" id="root" style="background:var(--card)">
+ <div class="in g2" style="align-items:start">
+  <div>
+   <h2>初心：為什麼要說這麼多話</h2>
+   <blockquote>我不是工程師，也沒有要做什麼複雜的東西……我真的不是為了讓 AI 去做什麼很厲害的事情，都是為了便利生活、想讓生活更有效率，但我卻花了非常多時間，又熬了好多次夜，全都是為了工作這件事。<small>12/08 16:28｜請軍師找出一週出錯的底層邏輯</small></blockquote>
+   <blockquote style="margin-top:14px">說實在的，如果現在的 AI 模型足夠聰明，我不需要說那麼多廢話、生那麼多氣、熬那麼多夜。<small>12/15 01:23｜決定把所有原話存上雲端</small></blockquote>
+  </div>
+  <div>
+   <img data-slot="IMG-004" src="images/IMG-004.webp" alt="大樹樹根下守護著一個發光的寶箱，裡面是無數張發光的小紙條" width="1000" height="667" loading="lazy">
+   <h3 style="margin-top:20px">我讀完的感想</h3>
+   <p>這些話不是抱怨的紀錄，是一份<b>頂級特助標準的現場教材</b>。教練每一次生氣，背後都對應一條守則：搬運工是第 12 條、講人話是第 10 條、不犯第二次是第 7 條、能決定的自己決定是第 8 條。</p>
+   <p>特助心法不是寫出來的，是教練在凌晨一句一句教出來的。等夠聰明的 AI 來提煉時，這些「當下情境＋原話」會比整理好的條文更有價值，因為它留住了<b>為什麼</b>。</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="how">
+ <div class="in">
+  <h2>怎麼做的、哪裡還不完整</h2>
+  <details open><summary>用了哪些資料</summary><ul>
+   <li>Mac 逐句原話紀錄的 12 月份：終端機對話，以及佩佩群、小龍蝦群、峰哥群等 LINE 群組。</li>
+   <li>赫米斯 12 月對話裡教練本人說的話。</li>
+   <li>去掉重複、圖片、系統訊息、AI 自己寫的交接摘要後，剩 528 句、約 6.9 萬字，逐句讀完。</li></ul></details>
+  <details><summary>怎麼確保一字不差</summary><ul>
+   <li>本頁 53 句引用，全部用程式回原始紀錄比對，53 句都找得到原文。</li>
+   <li>刪節的地方用「……」標出，沒有改字。</li></ul></details>
+  <details><summary>刻意排除的內容</summary><ul>
+   <li>教練給機器人的測試題不算心聲，例如問「零基礎學 AI」的「我創業兩年一直虧錢」，沒有收進來。</li>
+   <li>教練貼來的別人訊息、AI 回覆，不算教練原話。</li></ul></details>
+  <details><summary>還沒收到的來源</summary><ul>
+   <li>聯想、宏碁等別台電腦、手機 Claude、AntiGravity 對話、Plaud 錄音。</li></ul></details>
+  <details><summary>盲測約定</summary><ul>
+   <li>完全沒讀 AntiGravity 的提煉報告，本頁獨立完成。</li>
+   <li>插圖 4 張由 LK888 依同一畫風出圖；教練照片取自本人官方形象照。</li></ul></details>
+ </div>
+</section>
+
+<footer class="band"><div class="in">
+ <div>本網頁由 Claude AI 製作</div>
+ <div>出品人 <a href="https://www.bymyway.com/">大樹教練</a></div>
+ <div>友善連結 <a href="https://event.bymyway.com/curated/rongtree/">榮樹下</a></div>
+ <div><a href="https://event.bymyway.com/curated/skyteam/">顧問師天團・人才軍火庫</a></div>
+</div></footer>
+
+<button id="totop" aria-label="回到最上面">↑</button>
+<div id="ring" aria-hidden="true"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const quote=([q,s])=>`<blockquote>${esc(q)}<small>${esc(s)}</small></blockquote>`;
+
+/* 簾幕轉場：只在有 JS 時出現 */
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const c=document.createElement('div');c.id='curtain';document.body.appendChild(c);setTimeout(()=>c.remove(),1300)}
+
+/* 跑馬燈 */
+const mqItems=['時間就是生命','自己能決定的自己決定','拒絕當搬運工','同一個錯不犯第二次','講人話','簡單才是好方法','永遠留退路','好看也要好用','經驗要變成系統','教訓是用生命換來的'];
+$('mqin').innerHTML=[...mqItems,...mqItems].map(t=>`<span>${t}</span>`).join('');
+
+/* 時段長條 */
+const hours=[51,27,45,56,11,2,1,4,1,5,29,11,41,49,7,33,17,22,23,26,34,17,12,4];
+const mx=Math.max(...hours);
+$('bars').innerHTML=hours.map((v,h)=>`<i class="${h<6?'n':''}" style="height:${Math.max(2,v/mx*100)}%" title="${h} 點：${v} 句"></i>`).join('');
+
+/* 十大思維 */
+const icon=p=>`<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="26" fill="#2f8a5c"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${p}</g></svg>`;
+const I={clock:'<circle cx="26" cy="26" r="13"/><path d="M26 18v8l6 4"/>',check:'<path d="M16 27l7 7 13-15"/>',hand:'<path d="M18 30v-9a3 3 0 016 0v6M24 26v-8a3 3 0 016 0v9M30 26v-4a3 3 0 016 0v8c0 7-5 11-10 11s-9-3-10-8l-2-5"/>',loop:'<path d="M17 22a10 10 0 0118-3M35 30a10 10 0 01-18 3"/><path d="M35 14v6h-6M17 38v-6h6"/>',gem:'<path d="M17 20h18l5 7-14 14-14-14z"/><path d="M12 27h28M22 20l4 21 4-21"/>',talk:'<path d="M14 18h24v14H24l-6 6v-6h-4z"/>',line:'<path d="M14 26h24"/><circle cx="14" cy="26" r="3"/><circle cx="38" cy="26" r="3"/>',shield:'<path d="M26 13l11 4v9c0 7-5 12-11 14-6-2-11-7-11-14v-9z"/><path d="M21 27l4 4 7-8"/>',eye:'<path d="M12 26s5-9 14-9 14 9 14 9-5 9-14 9-14-9-14-9z"/><circle cx="26" cy="26" r="4"/>',tree:'<path d="M26 40V26"/><circle cx="26" cy="20" r="8"/><path d="M26 30l-7-5M26 33l7-5"/>'};
+const T=[
+{i:'clock',g:'做事',t:'時間就是生命',q:[['你知道你這樣真的很浪費我的生命和時間，我連睡覺時間都不夠，你還來問這種雞毛蒜皮的小事情。','12/06 12:48｜AI 把「要不要升級、要不要實測、名字是哪個字」丟回來問'],['好像我的額度不用錢一樣欸！','12/06 17:59｜改 EDM 上三個字，AI 看圖 132 次、吃掉 30% 額度']],c:'教練同時在算兩本帳：自己的睡眠，和 AI 的額度。半夜的每一次來回，兩本一起扣。'},
+{i:'check',g:'做事',t:'自己能決定的，自己決定',q:[['升級如果對我們系統比較好，又沒有什麼副作用，有什麼理由不要升？','12/06 12:48｜同一則，逐條回 AI 的四個問題'],['下載工具偏舊了就去更新，這東西不需要問我','12/14 12:37｜轉 400 多支影片前，AI 問要不要更新工具'],['以後那個真假的「真」就不用再想了。','12/12 13:29｜AI 又問分會名是哪個「真」']],c:'判斷標準只有一句：<em>對目標有好處、沒有副作用，就做。</em>要問，只問只有他能回答的事。'},
+{i:'hand',g:'做事',t:'拒絕當搬運工',q:[['自己控制我的螢幕，自己去打字、自己去搜尋，做到最後一步，你覺得需要我按的時候我再來按就好了。天天叫我當搬運工，煩不煩啊你？','12/01 03:24｜AI 一步步教他在設定頁找 bash，找不到'],['我最多按一下，其他都應是你來執行','12/04 15:09'],['你就給我一個網址就好了嘛。我的媽！','12/10 13:23｜AI 給檔案路徑，要他自己貼給 Muse']],c:'分工很清楚：<em>教練只負責「按一下」和「做決定」</em>，其餘從找、做、到給網址，都是 AI 的事。'},
+{i:'loop',g:'系統',t:'同一個錯，不犯第二次',q:[['我現在的問題是，你這一次的問題，我糾正你改錯，但我每一次要問的是：怎麼樣可以下次不要再犯一樣的錯？','12/03 13:51｜EDM 下載正常，放到網頁上卻變形'],['類似的問題是否自檢，不要讓我提醒你？','12/03 09:30｜介紹文字多一個字就多一行'],['下次完成的作品自動收錄，不要再讓我口頭提醒你了，這已經好幾次了。','12/09 12:03｜作品又沒收進大樹入口']],c:'他不要道歉，要「下一次」。修一個點不夠，要修<em>讓它發生的那個地方</em>，同類的一起找出來。'},
+{i:'gem',g:'系統',t:'教訓是用生命換來的',q:[['那 57 條是怎麼來的？那不是踩坑之後用生命燃燒出來的代價嗎？這麼寶貴的代價，你居然叫我清掉？','12/05 02:14｜AI 建議清掉 57 條沒觸發過的反射']],c:'沒觸發的教訓不是沒用，是在站崗。和 12/15「我說的話最寶貴」同一條線：<em>他珍惜一切付過代價的經驗</em>，包括自己的原話。'},
+{i:'talk',g:'溝通',t:'講人話，才能做判斷',q:[['這麼簡單的事情，報告講人話好不好？你去對照一下守則，看一下守則再來做事，有沒有一條叫做講白話文？','12/01 03:46｜AI 用「18 個服務」等術語報告 SSD 測試'],['話要說清楚，不清不楚的，我要怎麼做判斷？','12/06 13:03｜AI 只說「八支舊出圖腳本」沒說是什麼'],['那你下次不要給我那種我看不懂的東西，好不好？浪費我的時間，浪費我的生命','12/14 15:44｜AI 給了一個資料檔網址']],c:'講清楚不是禮貌問題：<em>看不懂，就不能決定，就等於白做。</em>'},
+{i:'line',g:'做事',t:'簡單才是好方法',q:[['複雜不一定是對的方法，簡單才是好方法','12/11 00:40｜交代 Muse 通訊系統的構想'],['只要拉最新的就好，拉那麼多東西要幹嘛？','12/02 10:06｜別台電腦每次同步要拉 2.9 GB'],['如果為了這個任務公開個幾天也完全沒問題啊，全部都做完之後再改回非公開','12/14 12:42｜400 多支非公開影片要轉文字']],c:'教練常比 AI 先看到捷徑：換個角度（暫時公開、直接查官網、一鍵轉 Gemini Notebook），整段工程就不用做。'},
+{i:'shield',g:'系統',t:'永遠留退路，才敢大步走',q:[['記住我最高指導原則：我們永遠有第二方案、第三方案，資料永遠會保全、不會遺失。','12/14 19:49｜規劃 Mac、SSD、時光機三份備份'],['有問題我們就立刻回本機；沒問題的話，就代表以後我們的資料都可以在 SSD 上面運作，這才是對的邏輯嘛。','12/01 02:55｜決定把系統搬到 SSD 實測'],['重要的東西永遠要備份。','12/14 19:17']],c:'敢搬、敢刪，是因為退路先備好。<em>先試一週、觀察、再刪</em>，是他做不可逆決定的固定手法。'},
+{i:'eye',g:'溝通',t:'好看，也要好用',q:[['給人的感覺好像清明節在祭祀死掉的人一樣。我就跟你說不要有那麼多的花，花不是強調重點，是它的色系。','12/01 00:00｜感謝狀設計'],['所以我只是想請你回答我，它除了很炫之外，具體功能到底是什麼？','12/01 17:44｜軍師記憶星球'],['不是只有好看，要實用，這樣懂我的意思嗎？','12/09 11:50｜三個賈維斯星球要能點進網頁']],c:'品味看第一眼的感受，功能看明天還會不會打開。<em>兩個都要，而且一次做好。</em>'},
+{i:'tree',g:'系統',t:'經驗要變成系統，能傳下去',q:[['你應該把這邊變成一套系統，下次我們再有同樣的問題、我再幫助別人的時候，我們才有解決方案','12/14 18:24｜搬 SSD 被擋，用捷徑解決後'],['我希望我在任何一個帳號所得到的技能與經驗都能同步到每個muse','12/10 13:16'],['未來我還有 20 個朋友，他們都會把他們的 Muse AI 電子信箱給我，那我都要統一由我們這邊的 AI 人工智慧去教會他們怎麼做。','12/11 00:53']],c:'他建的不是工具，是<em>一套能複製、能教別人的系統</em>。這是培訓師 27 年的本能，搬到了 AI 身上。'}];
+$('themes').innerHTML=T.map((x,n)=>`<article class="t" data-g="${x.g}"><header>${icon(I[x.i])}<div><div class="no">第 ${n+1} 條・${x.g}</div><h3>${esc(x.t)}</h3></div></header>${x.q.map(quote).join('')}<div class="clue"><em>線索</em>　${x.c}</div></article>`).join('');
+
+/* 篩選＋記在網址 */
+const groups=['全部',...new Set(T.map(x=>x.g))];
+const cnt=g=>g==='全部'?T.length:T.filter(x=>x.g===g).length;
+$('tags').innerHTML=groups.map(g=>`<button data-g="${g}">${g}（${cnt(g)}）</button>`).join('');
+const setF=(g,push)=>{document.querySelectorAll('#tags button').forEach(b=>b.classList.toggle('on',b.dataset.g===g));document.querySelectorAll('.t').forEach(a=>a.hidden=!(g==='全部'||a.dataset.g===g));if(push){const u=new URL(location);g==='全部'?u.searchParams.delete('f'):u.searchParams.set('f',g);history.replaceState(null,'',u)}};
+$('tags').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setF(b.dataset.g,true)});
+setF(new URLSearchParams(location.search).get('f')||'全部',false);
+
+/* 用人之道：亮點說明 */
+const S=[[22,10,'畫藍圖的','軍師：想清楚做法、寫成 SOP'],[68,13,'送信的','跨電腦信箱：一封信，大家都收得到'],[22,42,'畫畫的','TAVA、Muse：把構想做成漂亮網頁'],[76,45,'整理照片的','AntiGravity：把資料傳上雲端'],[20,76,'讀書的','小龍蝦：照 SOP 跑日常工作'],[70,83,'拿放大鏡的','赫米斯：生活管家兼進修秘書'],[50,45,'發光的樹心','大樹教練：只負責做決定和按一下']];
+const sp=$('spot');
+S.forEach(([x,y,a,b],i)=>{const bt=document.createElement('button');bt.style.left=x+'%';bt.style.top=y+'%';bt.setAttribute('aria-label',a);bt.onclick=()=>{$('spotcard').innerHTML=`<b>${esc(a)}</b>　${esc(b)}`};sp.appendChild(bt)});
+const P=[['這個任務不要浪費你，這個東西讓他去做就好，只是說你教他做正確的方法啦。','12/14 20:36｜赫米斯發 FB 訊息卡住，軍師想接手'],['如果我真的有什麼任務要讓赫米斯跑，我還是請你全部把 SOP 寫完之後再讓他去做','12/14 20:39'],['從今天起，你是我的『私人生活管家兼進修秘書』……工作上的網站跟系統不要碰，一律交給小龍蝦跟軍師。','12/13 10:59｜赫米斯升級後重新定位'],['所以你只需要把構想寫出來，然後我讓 TAVA AI 照著我首頁的入口版本去做。','12/14 16:10｜漂亮入口頁交給 TAVA'],['我們主要的工作電腦都在蘋果電腦（Mac 電腦）還有 GitHub，其他台電腦基本上都是分工','12/02 10:08'],['你用你的高智慧思考，看哪一個才是簡單、有效、快速，好不好？','12/11 00:52｜用 Gmail 還是倉庫通信，交給軍師判斷']];
+$('peopleq').innerHTML=P.map(quote).join('');
+const H=[['生日祝福只有生日當天才發，這邏輯夠清楚了吧？你在人家生日當天祝人家生日快樂，正不正常？','12/14 18:37｜赫米斯把生日祝福發給不是當天生日的人'],['我唯一的顧慮是我每一個人都要發這件事情，會不會讓人覺得我們在發廣告信、會被檢舉？所以我才請你慢慢來、慢慢發','12/14 18:41'],['產業服務鏈，在 BNI 叫「業務人脈圈」：不同的專業類別，服務同一個市場。','12/02 04:10｜示範母嬰市場李小華的案例'],['同業也可以合作：美國一個分會有 16 位律師……分工不同，反而一起做更大的生意。','12/02 04:10'],['因為 LK888 是我的資產，所以只有特定時候才會讓它出圖。','12/02 02:36｜講課 3 小時內才開放學員出圖'],['畢竟我們這是對外公開的，該怎麼寫就怎麼寫，不要因為後面的字就改了前面的','12/05 02:07｜名單兩個版本用字不同']];
+$('heartq').innerHTML=H.map(quote).join('');
+const K=[['不是你的問題啦，因為那是在另外一個對話框聊天，所以你這邊搞不清楚狀況、不知道是很正常的啦。','12/02 04:38'],['好，我耍了一個烏龍，我也承認我沒有搞清楚情況，給了錯誤的資訊。','12/04 03:25｜理監事照片名單'],['這一點也是因為你沒有讀守則，我都不怪你。','12/05 02:16'],['好的，太棒了！你果然有自動自發的精神啊。','12/08 21:24｜AI 主動把 Mac 變慢的原因一起解決']];
+$('kindq').innerHTML=K.map(quote).join('');
+
+/* 金句牆＋每日一推 */
+const W=[['重要的東西永遠要備份。','12/14'],['複雜不一定是對的方法，簡單才是好方法','12/11'],['不是只有好看，要實用','12/09'],['花不是強調重點，是它的色系。','12/01'],['我最多按一下，其他都應是你來執行','12/04'],['能不能一次就把事情做好？','12/02'],['分工不同，反而一起做更大的生意。','12/02'],['最重要的是我說了什麼話，那個最寶貴。','12/15'],['那不是踩坑之後用生命燃燒出來的代價嗎？','12/05'],['類似的問題是否自檢，不要讓我提醒你？','12/03'],['話要說清楚，不清不楚的，我要怎麼做判斷？','12/06'],['我們永遠有第二方案、第三方案，資料永遠會保全、不會遺失。','12/14']];
+const d=new Date(),day=Math.floor(new Date(d.getFullYear(),d.getMonth(),d.getDate())/864e5),k=day%W.length;
+$('todayq').textContent=W[k][0];$('todaylabel').textContent=`今日一句（${W[k][1]}，每天自動換一句）`;
+$('wq').innerHTML=W.filter((_,i)=>i!==k).slice(0,9).map(([q,s])=>`<q>${esc(q)}<small>${esc(s)}</small></q>`).join('');
+
+/* 盲點 */
+const B=[['把決定丟回給人','「哪一件事情是你覺得應該問我的？」（12/06）','有好處、沒副作用就做，做完一行交代'],['叫人複製貼上','「天天叫我當搬運工，煩不煩啊你？」（12/01）','自己做到最後一步，只留「按一下」，給可點的網址'],['只修這一次','「怎麼樣可以下次不要再犯一樣的錯？」（12/03）','修源頭，同類一起盤點'],['用術語報告','「報告講人話好不好？」（12/01）','講結論和他要做什麼'],['小事反覆驗證、燒額度','「他修一張圖居然要來來回回看 132 次，這還叫人工智慧嗎？」（12/06）','一次做對，看一次就交'],['空轉、一直問系統','「好端端的沒事問什麼問題呢？」（12/01，SSD 每秒報錯 8 次）','事情發生才動：教練一說話就先讀信（12/11）'],['自作主張花錢','「你為什麼沒有先問我？我沒有要 1080p 啊」（12/13）','花錢的事先報價，預設最省的規格'],['只顧炫','「它除了很炫之外，具體功能到底是什麼？」（12/01）','每個畫面都要能點進真正的網頁']];
+$('bl').insertAdjacentHTML('beforeend',B.map(([a,b,c])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span><span>${esc(c)}</span></div>`).join(''));
+
+/* 我是誰 */
+const top=()=>document.querySelector('header.top').offsetHeight+12;
+const go=id=>{const el=$(id);if(!el)return;window.scrollTo({top:el.getBoundingClientRect().top+scrollY-top(),behavior:'smooth'})};
+document.querySelectorAll('.who button').forEach(b=>b.onclick=()=>{const ids=b.dataset.go.split(',');document.querySelectorAll('.hl').forEach(x=>x.classList.remove('hl'));ids.forEach(i=>$(i).querySelector('h2').classList.add('hl'));$('whotip').textContent='先讀：'+ids.map(i=>$(i).querySelector('h2').textContent).join('、再讀：');go(ids[0])});
+
+/* 平滑捲動扣表頭＋漢堡選單 */
+const menu=$('menu'),burger=$('burger');
+burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+document.querySelectorAll('a[href^="#"]').forEach(a=>{if(a.id==='brandTop')return;a.addEventListener('click',e=>{const id=a.getAttribute('href').slice(1);if(!id||!$(id))return;e.preventDefault();menu.classList.remove('open');burger.setAttribute('aria-expanded',false);go(id)})});
+$('brandTop').addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});setTimeout(()=>{if(window.scrollY>2)window.scrollTo({top:0,behavior:'instant'})},700)});
+
+/* 段落導覽亮起＋回頂 */
+const secs=[...menu.querySelectorAll('a')].map(a=>$(a.getAttribute('href').slice(1)));
+const onScroll=()=>{$('totop').classList.toggle('show',scrollY>600);let cur=null;secs.forEach(s=>{if(s.getBoundingClientRect().top<top()+40)cur=s.id});menu.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+$('totop').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+
+/* 逐字打字（文字本來就在，打字只是重播） */
+const ty=$('type'),full=ty.dataset.text;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){let i=0;ty.textContent='';const cur=document.createElement('b');const step=()=>{ty.textContent=full.slice(0,++i);ty.appendChild(cur);if(i<full.length)setTimeout(step,90)};setTimeout(step,900)}
+
+/* 數字跳動：進畫面才跳，最後停在 HTML 寫的值 */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,n=+el.dataset.n,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);el.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(f);else el.textContent=n};requestAnimationFrame(f)}),{threshold:.6});
+document.querySelectorAll('.cnt').forEach(el=>io.observe(el));
+
+/* 圓形跟隨游標（只在有滑鼠的裝置） */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){const r=$('ring');r.style.display='block';let x=0,y=0,cx=0,cy=0;addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY});const loop=()=>{cx+=(x-cx)*.2;cy+=(y-cy)*.2;r.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(loop)};loop();document.addEventListener('mouseover',e=>{const big=!!e.target.closest('a,button');r.style.width=r.style.height=big?'54px':'34px';r.style.margin=big?'-27px 0 0 -27px':'-17px 0 0 -17px'})}
+
+/* 流光尾跡（金句牆深色區）＋重特效自己休息 */
+const cv=$('trail'),cx2=cv.getContext('2d');let W2,H2,pts=[],run=false,raf=0,T2=0,frame=0;
+const mobile=()=>innerWidth<=768||(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||'')));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const size=()=>{const dpr=Math.min(2,devicePixelRatio||1);W2=cv.clientWidth;H2=cv.clientHeight;cv.width=W2*dpr;cv.height=H2*dpr;cx2.setTransform(dpr,0,0,dpr,0,0);cx2.fillStyle='#0f3d2e';cx2.fillRect(0,0,W2,H2);const n=reduce?110:(mobile()?250:700);pts=Array.from({length:n},()=>({x:Math.random()*W2,y:Math.random()*H2,l:90+Math.random()*220}))};
+const draw=()=>{raf=requestAnimationFrame(draw);if(document.hidden)return;frame++;if(mobile()&&frame%2)return;T2+=.0026;cx2.globalCompositeOperation='source-over';cx2.fillStyle='rgba(15,61,46,.045)';cx2.fillRect(0,0,W2,H2);cx2.globalCompositeOperation='lighter';cx2.lineWidth=1.4;for(const p of pts){const a=(Math.sin(p.x*.0062+T2)+Math.sin(p.y*.0081-T2*1.4)+Math.sin((p.x+p.y)*.0037+T2*.6))*1.5;const nx=p.x+Math.cos(a)*1.7,ny=p.y+Math.sin(a)*1.7;cx2.strokeStyle=`hsla(${28+30*p.x/W2},95%,62%,.5)`;cx2.beginPath();cx2.moveTo(p.x,p.y);cx2.lineTo(nx,ny);cx2.stroke();p.x=nx;p.y=ny;if(--p.l<0||p.x<0||p.x>W2||p.y<0||p.y>H2){p.x=Math.random()*W2;p.y=Math.random()*H2;p.l=90+Math.random()*220}}};
+const ro=new ResizeObserver(size);ro.observe(cv);
+const vis=new IntersectionObserver(es=>{const on=es[0].isIntersecting;if(on&&!run&&!reduce){run=true;draw()}else if(!on&&run){run=false;cancelAnimationFrame(raf)}},{rootMargin:'100px 0px'});vis.observe(cv);
+if(reduce){size();for(let i=0;i<120;i++){}}
+}
+</script>
+<script>
+/* 大樹網頁「不斷詞＋不留孤字」小程式（2026-11-30 軍師）
+   直接整段貼進 index.html 最後的 <script> 裡（不要外連）。CSS 另外要有：
+   .nw{white-space:nowrap}
+   做的事：網頁打開時，把「數字＋單位、括號來源、書名、引號短語、英文詞組」包成不換行，
+   再用瀏覽器中文斷詞把兩字以上的詞包成不換行（詞語不拆），再把每段文字的最後 4 個字（結尾是標點就 5 個）黏在一起，避免最後一行只剩一兩個字。 */
+(function () {
+  var PAT = /\d{4}\/\d{1,2}(?:\/\d{1,2})?|(?:全球|全台|全國|亞洲|亞太)?第\s?\d+\s?(?:名|屆|期|位|次|梯)|(?:\d+\s?(?:金|銀|銅|佳作|優選|入選)\s?){2,}|\d[\d,.]*\s?(?:年代|年|月|日|位|名|家|張|間|屆|號|歲|萬|億|元|分鐘|小時|天|週|%|％|公里|公尺|個|項|場|次|人|件|本|部|座|所|期|堂|梯|席|樓|段|巷|弄)|[（(][^（）()]{1,12}[）)]|《[^《》]{1,16}》|「[^「」]{1,10}」|[A-Za-z][A-Za-z0-9.&'’\-]*(?:\s[A-Za-z0-9][A-Za-z0-9.&'’\-]*){0,3}/g;
+  var SKIP = 'script,style,noscript,textarea,input,select,code,pre,.nw,[data-no-nw]';
+  function wrapText(node) {
+    var t = node.nodeValue; PAT.lastIndex = 0; if (!PAT.test(t)) return; PAT.lastIndex = 0;
+    var f = document.createDocumentFragment(), last = 0, m;
+    while ((m = PAT.exec(t))) {
+      if (m[0].length < 2) continue;
+      f.appendChild(document.createTextNode(t.slice(last, m.index)));
+      var s = document.createElement('span'); s.className = 'nw'; s.textContent = m[0]; f.appendChild(s);
+      last = m.index + m[0].length;
+    }
+    f.appendChild(document.createTextNode(t.slice(last)));
+    node.parentNode.replaceChild(f, node);
+  }
+  var root = document.querySelector('main') || document.body;
+  // 前置：flex／grid 的容器裡，每一段文字本來就是「一個項目」；後面會把文字切成很多小塊，會變成很多項目、中間多出間距。
+  // 所以先把這種容器底下的每段文字各包一層 span，保持原本「一段文字＝一個項目」。
+  root.querySelectorAll('*').forEach(function (el) {
+    if (el.closest(SKIP) || !/flex|grid/.test(getComputedStyle(el).display)) return;
+    [].slice.call(el.childNodes).forEach(function (c) {
+      if (c.nodeType === 3 && c.nodeValue.trim()) { var w0 = document.createElement('span'); c.parentNode.replaceChild(w0, c); w0.appendChild(c); }
+    });
+  });
+  var list = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n;
+  while ((n = w.nextNode())) if (n.nodeValue.trim() && !n.parentElement.closest(SKIP)) list.push(n);
+  list.forEach(wrapText);
+  // 段尾防孤字：p、li、h1～h4、figcaption、dd、blockquote 的最後一個文字節點
+  root.querySelectorAll('p,li,h1,h2,h3,h4,figcaption,dd,blockquote').forEach(function (el) {
+    if (el.closest(SKIP) || el.textContent.trim().length < 10) return;
+    var tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), lastNode = null, x;
+    while ((x = tw.nextNode())) if (x.nodeValue.trim() && !x.parentElement.closest('.nw')) lastNode = x;
+    if (!lastNode) return;
+    var v = lastNode.nodeValue.replace(/\s+$/, ''), k = /[，。、；：！？」』）]$/.test(v) ? 5 : 4;
+    if (v.length <= k) return;
+    var s = document.createElement('span'); s.className = 'nw'; s.textContent = v.slice(-k);
+    lastNode.nodeValue = v.slice(0, -k); lastNode.parentNode.insertBefore(s, lastNode.nextSibling);
+  });
+  // 詞語不拆（2026-12-03 加）：用瀏覽器內建中文斷詞，在「詞與詞之間」放可換行位置（<wbr>），
+  // 並對該段文字開 word-break:keep-all（只在詞與詞之間換行），所以「音樂會」「協會」不會被行尾切成兩半。
+  // 不用包成不換行的 span（實測相鄰 span 會黏成一長串、手機畫面被撐破）。瀏覽器沒有 Intl.Segmenter 時自動略過。
+  if (window.Intl && Intl.Segmenter) {
+    var st = document.createElement('style'); st.textContent = '.kz{word-break:keep-all;overflow-wrap:anywhere}'; document.head.appendChild(st);
+    var sg = new Intl.Segmenter('zh-Hant', { granularity: 'word' }), CJK = /[\u4e00-\u9fff]/;
+    var tw2 = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), L2 = [], q;
+    while ((q = tw2.nextNode())) if (CJK.test(q.nodeValue) && !q.parentElement.closest(SKIP + ',[aria-hidden="true"]')) L2.push(q);
+    L2.forEach(function (node) {
+      var f = document.createDocumentFragment(), prevWord = false, any = false;
+      for (var it of sg.segment(node.nodeValue)) {
+        var isW = it.isWordLike && CJK.test(it.segment);
+        if (isW && prevWord) { f.appendChild(document.createElement('wbr')); any = true; }
+        f.appendChild(document.createTextNode(it.segment)); prevWord = isW;
+      }
+      if (any) { var par = node.parentNode; par.replaceChild(f, node); par.classList.add('kz'); }
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
