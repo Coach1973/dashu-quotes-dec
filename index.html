@@ -139,7 +139,6 @@ footer{background:var(--deep);color:#e6f1ea;font-size:20px;line-height:2}
 footer a{color:var(--sun)}
 #totop{position:fixed;right:18px;bottom:18px;z-index:15;width:56px;height:56px;border-radius:50%;border:0;background:var(--leaf);color:#fff;font-size:22px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
 #totop.show{opacity:1;pointer-events:auto}
-#ring{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:2px solid var(--acc);border-radius:50%;pointer-events:none;z-index:30;display:none;transition:width .2s,height .2s}
 #curtain{position:fixed;inset:0;background:var(--deep);z-index:50;transform-origin:top;animation:cur .9s .2s cubic-bezier(.7,0,.3,1) forwards}
 @keyframes cur{to{transform:scaleY(0)}}
 
@@ -340,7 +339,6 @@ footer a{color:var(--sun)}
 </div></footer>
 
 <button id="totop" aria-label="回到最上面">↑</button>
-<div id="ring" aria-hidden="true"></div>
 
 <script>
 {
@@ -430,8 +428,6 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){let i=0;ty.textConte
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,n=+el.dataset.n,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);el.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(f);else el.textContent=n};requestAnimationFrame(f)}),{threshold:.6});
 document.querySelectorAll('.cnt').forEach(el=>io.observe(el));
 
-/* 圓形跟隨游標（只在有滑鼠的裝置） */
-if(matchMedia('(hover:hover) and (pointer:fine)').matches){const r=$('ring');r.style.display='block';let x=0,y=0,cx=0,cy=0;addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY});const loop=()=>{cx+=(x-cx)*.2;cy+=(y-cy)*.2;r.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(loop)};loop();document.addEventListener('mouseover',e=>{const big=!!e.target.closest('a,button');r.style.width=r.style.height=big?'54px':'34px';r.style.margin=big?'-27px 0 0 -27px':'-17px 0 0 -17px'})}
 
 /* 流光尾跡（金句牆深色區）＋重特效自己休息 */
 const cv=$('trail'),cx2=cv.getContext('2d');let W2,H2,pts=[],run=false,raf=0,T2=0,frame=0;
